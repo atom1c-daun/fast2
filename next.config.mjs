@@ -1,9 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
-  images: {
-    unoptimized: true
-  }
+  output: 'export', // ключевой момент для статического HTML
 }
 
 export default nextConfig
